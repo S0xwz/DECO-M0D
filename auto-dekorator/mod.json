@@ -1,0 +1,9 @@
+{
+  "geode": "5.11.2",
+  "gd": { "win": "2.2081", "android": "2.2081" },
+  "id": "w2nter.autodeco",
+  "name": "Auto Dekorator",
+  "version": "v1.0.0",
+  "developer": "W2nter",
+  "description": "Dekoruje caly poziom w edytorze jednym przyciskiem."
+}
